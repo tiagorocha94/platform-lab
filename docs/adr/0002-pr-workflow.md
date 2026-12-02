@@ -9,10 +9,10 @@ Even as a solo project, the workflow is itself a cross-cutting concern worth pra
 
 ## Decision
 
-- **`main` is protected** in every repo: changes land through a pull request with passing status checks. Required approvals are set to 0 while the project has a single contributor. A review pass (human or Claude) before merging stands in for a second pair of eyes.
+- **`main` is protected** in every repo: changes land through a pull request with passing status checks. Required approvals are set to 0 while the project has a single contributor. A review pass (human or AI) before merging stands in for a second pair of eyes.
 - **Squash-merge** to keep history readable.
 - **Conventional commit** prefixes: `feat:`, `fix:`, `docs:`, `chore:`, `refactor:`, `test:`.
-- **Plan lives in issues:** in this repo, each roadmap phase is a milestone and each step an issue. Satellite repo PRs link back with `Part of tiagorocha94/platform-lab#N`.
+- **Plan lives in issues:** in this repo, each roadmap milestone (M1, M2, ...) is a GitHub milestone and each step an issue. Satellite repo PRs link back with `Part of tiagorocha94/platform-lab#N`.
 - **PR template** includes a *Related PRs* section. Cross-repo changes list every PR and the merge order.
 - **Cross-repo change flow:**
   1. Open and merge the library PR.

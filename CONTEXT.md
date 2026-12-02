@@ -23,15 +23,15 @@ The components themselves (an edge API, downstream services, etc.) are **not the
 | Repo | Role | Status |
 |---|---|---|
 | [tiagorocha94/platform-lab](https://github.com/tiagorocha94/platform-lab) | Entrypoint: docs, ADRs, concern catalog, local observability stack | active |
-| tiagorocha94/platform-libs | Go multi-module repo with reusable packages: `log`, `health`, `db`, `httpclient`, `config` | planned |
-| tiagorocha94/lab-services | Emulated architecture: edge API (auth, rate limit, validation, cache) plus downstream services, DB, cache, fault injection | planned |
+| tiagorocha94/lab-services | Emulated architecture: edge API plus downstream services, later with DB, cache and fault injection. Created in M2 as naive apps | planned (M2) |
+| tiagorocha94/platform-libs | Go multi-module repo with reusable packages: `log`, `health`, `config`, `db`, `httpclient`. Created in M4, extracted from patterns observed in `lab-services` | planned (M4) |
 
 ## Where things are
 
-- Plan: [`docs/roadmap.md`](docs/roadmap.md)
+- Plan (milestones M1 to M11): [`docs/roadmap.md`](docs/roadmap.md)
 - Concern catalog and status: [`docs/concerns/README.md`](docs/concerns/README.md)
 - Decisions: [`docs/adr/`](docs/adr/)
 
 ## Current focus
 
-Phase 1: foundation (this repo's docs, workflow and concern catalog). See the roadmap.
+M1: foundation (this repo's docs, workflow and concern catalog). Next is M2, the naive apps in `lab-services`. See the [roadmap](docs/roadmap.md) and [ADR-0003](docs/adr/0003-iterative-build-order.md) for why the order is apps, then stack, then packages.

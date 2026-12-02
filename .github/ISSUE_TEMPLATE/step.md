@@ -1,6 +1,6 @@
 ---
 name: Roadmap step
-about: One step of a roadmap phase
+about: One step of a roadmap milestone
 title: ""
 labels: ""
 ---
@@ -9,9 +9,9 @@ labels: ""
 
 <!-- What should be true when this is done? -->
 
-## Roadmap phase
+## Roadmap milestone
 
-<!-- Phase number and name from docs/roadmap.md -->
+<!-- Milestone (M1, M2, ...) from docs/roadmap.md -->
 
 ## Concerns touched
 
