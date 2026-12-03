@@ -27,9 +27,9 @@ Legend: `[x]` done, `[ ]` open.
 - [x] Entrypoint docs: README, CONTEXT, ADR-0001, ADR-0002, concern catalog
 - [x] Roadmap and iteration approach (ADR-0003)
 - [x] PR template, issue template, CODEOWNERS
-- [ ] Protect `main` and configure the PR workflow in GitHub (UI steps, after the scaffold PR merges)
+- [x] Protect `main` and configure the PR workflow in GitHub
 - [x] Create GitHub milestones from this roadmap
-- [ ] Create GitHub issues for each step
+- [x] Create GitHub issues for each step (M2 onward)
 
 ## M2: Walking skeleton (naive apps)
 
