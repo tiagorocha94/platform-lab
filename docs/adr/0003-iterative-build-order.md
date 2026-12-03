@@ -19,14 +19,14 @@ Build in this order, and let each step be justified by the previous one:
 3. **Packages extracted from observed pain.** Every concern follows the loop: need, naive version, observed pain, package, adoption in the apps, verification in the stack, concern doc.
 4. **Failure drills** once health, dependencies and signals exist, to check that the signals tell the truth.
 
-Each roadmap milestone states what it builds on and what it unlocks, so the links between steps stay explicit. Components that a milestone does not yet need (for example a database or a cache) are added in the milestone that needs them, not earlier.
+Each roadmap milestone states what it builds on and what it unlocks, so the links between steps stay explicit. Components that a milestone does not yet need (a database, a cache, Prometheus, Tempo, Toxiproxy) are added in the step that needs them, not earlier. Every step is one reviewable change with real content (no empty scaffolds), and the docs for a change ship in the same step. The full rules are in the [roadmap](../roadmap.md).
 
 ## Consequences
 
 - Every package has a documented origin: a visible problem in the apps.
 - Early milestones look unpolished by design. The naive baseline is kept (in notes and history) as the "before" in a before-and-after comparison.
 - Some refactoring across repos is expected, which exercises the cross-repo PR workflow from [ADR-0002](0002-pr-workflow.md).
-- The observability stack is partly idle at first (metrics and traces stay empty until their milestone). That is accepted instead of speculating on what to emit.
+- The observability stack grows with the signals: logs first (M3), then metrics and traces (M8) when the packages emit them. Nothing is deployed in advance and left idle.
 
 ## Alternatives considered
 
