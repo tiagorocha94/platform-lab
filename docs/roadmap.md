@@ -35,13 +35,11 @@ Legend: `[x]` done, `[ ]` open.
 
 *Builds on: M1. Unlocks: M3 (something to observe) and every package milestone (something to refactor).*
 
-Create `lab-services` with the smallest realistic setup, using the stdlib only and **no shared packages**:
+Create `lab-services` with the smallest realistic setup, using the stdlib only and **no shared packages**. The services are deliberately naive: ad-hoc logging (`log.Printf` or similar), a `/health` that always returns 200, hardcoded config and URLs, no timeouts. That naivety is the baseline later milestones improve on, so it is part of each service step and not a separate one.
 
-- [ ] Repo with branch protection, one standalone Go module per service (no `go.work` yet, since there is nothing shared)
-- [ ] `edge-api`: public-facing HTTP API that calls a downstream service
-- [ ] `orders-api` (name is illustrative): one downstream service with in-memory data
-- [ ] Naive logging (`log.Printf` or similar), naive `/health` that always returns 200, hardcoded config
-- [ ] Docker Compose to run the apps locally with one command
+- [ ] Create the `lab-services` repo (protected like this one) together with its first service, `orders-api` (name is illustrative): a standalone Go module with in-memory data
+- [ ] `edge-api`: public-facing HTTP API that calls `orders-api`
+- [ ] Docker Compose to run both services locally with one command
 - [ ] **Baseline notes:** write down what is inconsistent or missing between the two services (log shapes, health semantics, config handling, timeouts). These notes are the input to every later milestone.
 
 ## M3: Local observability stack
