@@ -28,8 +28,8 @@ Legend: `[x]` done, `[ ]` open.
 - [x] Roadmap and iteration approach (ADR-0003)
 - [x] PR template, issue template, CODEOWNERS
 - [ ] Protect `main` and configure the PR workflow in GitHub (UI steps, after the scaffold PR merges)
-- [ ] Create GitHub milestones and issues from this roadmap
-- [ ] Add `CONTEXT.md` and the concern catalog to the AI assistant's project knowledge (if one is used)
+- [x] Create GitHub milestones from this roadmap
+- [ ] Create GitHub issues for each step
 
 ## M2: Walking skeleton (naive apps)
 
